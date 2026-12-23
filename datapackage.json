@@ -484,7 +484,7 @@
     {
       "name": "coca-by-department",
       "title": "Nariño had 75,000 hectares of coca in 2024, up from 13,000 in 2013",
-      "description": "Hectares planted with coca at the end of 2013 and 2024, in the eight departments with the most in 2024.",
+      "description": "Hectares planted with coca at the end of 2024 in the eight departments with the most. The white line in each bar marks the level at the end of 2013.",
       "resources": [
         "departments"
       ],
@@ -508,80 +508,72 @@
             "as": "ha"
           },
           {
-            "calculate": "toString(datum.yr)",
-            "as": "y2"
+            "calculate": "datum.yr == 2013 ? datum.ha : null",
+            "as": "before"
+          },
+          {
+            "calculate": "datum.yr == 2024 ? datum.ha : null",
+            "as": "after"
+          },
+          {
+            "aggregate": [
+              {
+                "op": "max",
+                "field": "before",
+                "as": "before"
+              },
+              {
+                "op": "max",
+                "field": "after",
+                "as": "after"
+              }
+            ],
+            "groupby": [
+              "department"
+            ]
           }
         ],
-        "encoding": {
-          "y": {
-            "field": "department",
-            "type": "nominal",
-            "sort": [
-              "Nariño",
-              "Norte de Santander",
-              "Putumayo",
-              "Cauca",
-              "Antioquia",
-              "Bolívar",
-              "Córdoba",
-              "Chocó"
-            ],
-            "axis": {
-              "title": null,
-              "labelFontSize": 12,
-              "ticks": false,
-              "domain": false,
-              "labelLimit": 200
-            }
-          },
-          "yOffset": {
-            "field": "y2",
-            "type": "nominal",
-            "scale": {
-              "domain": [
-                "2013",
-                "2024"
-              ]
-            }
-          },
-          "x": {
-            "field": "ha",
-            "type": "quantitative",
-            "axis": {
-              "title": "Hectares of coca",
-              "format": ",d",
-              "tickCount": 5
-            },
-            "scale": {
-              "domain": [
-                0,
-                85000
-              ]
-            }
-          }
-        },
         "layer": [
           {
             "mark": {
-              "type": "bar"
+              "type": "bar",
+              "color": "#111827"
             },
             "encoding": {
-              "color": {
-                "field": "y2",
+              "y": {
+                "field": "department",
                 "type": "nominal",
-                "title": null,
+                "sort": [
+                  "Nariño",
+                  "Norte de Santander",
+                  "Putumayo",
+                  "Cauca",
+                  "Antioquia",
+                  "Bolívar",
+                  "Córdoba",
+                  "Chocó"
+                ],
+                "axis": {
+                  "title": null,
+                  "labelFontSize": 12,
+                  "ticks": false,
+                  "domain": false,
+                  "labelLimit": 200
+                }
+              },
+              "x": {
+                "field": "after",
+                "type": "quantitative",
+                "axis": {
+                  "title": "Hectares of coca",
+                  "format": ",d",
+                  "tickCount": 5
+                },
                 "scale": {
                   "domain": [
-                    "2013",
-                    "2024"
-                  ],
-                  "range": [
-                    "#b6bbc3",
-                    "#111827"
+                    0,
+                    85000
                   ]
-                },
-                "legend": {
-                  "orient": "top"
                 }
               },
               "tooltip": [
@@ -590,12 +582,75 @@
                   "title": "Department"
                 },
                 {
-                  "field": "y2",
-                  "title": "Year"
+                  "field": "before",
+                  "title": "2013",
+                  "format": ",.0f"
                 },
                 {
-                  "field": "ha",
+                  "field": "after",
+                  "title": "2024",
+                  "format": ",.0f"
+                }
+              ]
+            }
+          },
+          {
+            "mark": {
+              "type": "tick",
+              "color": "#ffffff",
+              "thickness": 3,
+              "size": 26
+            },
+            "encoding": {
+              "y": {
+                "field": "department",
+                "type": "nominal",
+                "sort": [
+                  "Nariño",
+                  "Norte de Santander",
+                  "Putumayo",
+                  "Cauca",
+                  "Antioquia",
+                  "Bolívar",
+                  "Córdoba",
+                  "Chocó"
+                ],
+                "axis": {
+                  "title": null,
+                  "labelFontSize": 12,
+                  "ticks": false,
+                  "domain": false,
+                  "labelLimit": 200
+                }
+              },
+              "x": {
+                "field": "before",
+                "type": "quantitative",
+                "axis": {
                   "title": "Hectares of coca",
+                  "format": ",d",
+                  "tickCount": 5
+                },
+                "scale": {
+                  "domain": [
+                    0,
+                    85000
+                  ]
+                }
+              },
+              "tooltip": [
+                {
+                  "field": "department",
+                  "title": "Department"
+                },
+                {
+                  "field": "before",
+                  "title": "2013",
+                  "format": ",.0f"
+                },
+                {
+                  "field": "after",
+                  "title": "2024",
                   "format": ",.0f"
                 }
               ]
@@ -605,13 +660,49 @@
             "mark": {
               "type": "text",
               "align": "left",
-              "dx": 4,
+              "dx": 5,
               "fontSize": 11,
               "color": "#374151"
             },
             "encoding": {
+              "y": {
+                "field": "department",
+                "type": "nominal",
+                "sort": [
+                  "Nariño",
+                  "Norte de Santander",
+                  "Putumayo",
+                  "Cauca",
+                  "Antioquia",
+                  "Bolívar",
+                  "Córdoba",
+                  "Chocó"
+                ],
+                "axis": {
+                  "title": null,
+                  "labelFontSize": 12,
+                  "ticks": false,
+                  "domain": false,
+                  "labelLimit": 200
+                }
+              },
+              "x": {
+                "field": "after",
+                "type": "quantitative",
+                "axis": {
+                  "title": "Hectares of coca",
+                  "format": ",d",
+                  "tickCount": 5
+                },
+                "scale": {
+                  "domain": [
+                    0,
+                    85000
+                  ]
+                }
+              },
               "text": {
-                "field": "ha",
+                "field": "after",
                 "type": "quantitative",
                 "format": ",.0f"
               }
