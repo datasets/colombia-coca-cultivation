@@ -1,0 +1,577 @@
+year,department_code,department,coca_hectares,municipalities_with_coca,share_of_national_percent,small_fields
+2001,05,Antioquia,3386.3,31,2.47,not counted
+2001,13,Bolívar,6140.6,10,4.48,not counted
+2001,15,Boyacá,83.49,4,0.06,not counted
+2001,17,Caldas,,0,,not counted
+2001,18,Caquetá,13786.34,15,10.07,not counted
+2001,19,Cauca,2928.97,12,2.14,not counted
+2001,20,Cesar,,0,,not counted
+2001,23,Córdoba,639.9,4,0.47,not counted
+2001,25,Cundinamarca,1.62,1,0.00,not counted
+2001,27,Chocó,354,1,0.26,not counted
+2001,44,La Guajira,193.71,1,0.14,not counted
+2001,47,Magdalena,450.25,2,0.33,not counted
+2001,50,Meta,10746.38,10,7.85,not counted
+2001,52,Nariño,7393.14,19,5.40,not counted
+2001,54,Norte de Santander,11718.97,11,8.56,not counted
+2001,68,Santander,160.15,6,0.12,not counted
+2001,76,Valle del Cauca,186.35,1,0.14,not counted
+2001,81,Arauca,2169.34,5,1.58,not counted
+2001,86,Putumayo,41050.4,10,29.98,not counted
+2001,91,Amazonas,508.16,5,0.37,not counted
+2001,94,Guainía,1119.81,5,0.82,not counted
+2001,95,Guaviare,24063.57,4,17.58,not counted
+2001,97,Vaupés,1770.76,5,1.29,not counted
+2001,99,Vichada,8065.87,2,5.89,not counted
+2002,05,Antioquia,3029,22,2.97,not counted
+2002,13,Bolívar,2735,10,2.68,not counted
+2002,15,Boyacá,118,9,0.12,not counted
+2002,17,Caldas,,0,,not counted
+2002,18,Caquetá,8412,16,8.24,not counted
+2002,19,Cauca,2121,7,2.08,not counted
+2002,20,Cesar,,0,,not counted
+2002,23,Córdoba,385,3,0.38,not counted
+2002,25,Cundinamarca,57,1,0.06,not counted
+2002,27,Chocó,,0,,not counted
+2002,44,La Guajira,354,2,0.35,not counted
+2002,47,Magdalena,644,2,0.63,not counted
+2002,50,Meta,9219,11,9.03,not counted
+2002,52,Nariño,15132,18,14.82,not counted
+2002,54,Norte de Santander,8042,12,7.88,not counted
+2002,68,Santander,465,15,0.46,not counted
+2002,76,Valle del Cauca,111,3,0.11,not counted
+2002,81,Arauca,2215,5,2.17,not counted
+2002,86,Putumayo,13726,10,13.45,not counted
+2002,91,Amazonas,783,6,0.77,not counted
+2002,94,Guainía,748,5,0.73,not counted
+2002,95,Guaviare,27380,4,26.82,not counted
+2002,97,Vaupés,1486,5,1.46,not counted
+2002,99,Vichada,4909,2,4.81,not counted
+2003,05,Antioquia,4264.71,25,4.94,not counted
+2003,13,Bolívar,4471.06,13,5.18,not counted
+2003,15,Boyacá,593.96,10,0.69,not counted
+2003,17,Caldas,53.71,3,0.06,not counted
+2003,18,Caquetá,7229.98,16,8.37,not counted
+2003,19,Cauca,1443.02,10,1.67,not counted
+2003,20,Cesar,,0,,not counted
+2003,23,Córdoba,837.7,4,0.97,not counted
+2003,25,Cundinamarca,56.94,3,0.07,not counted
+2003,27,Chocó,453.58,7,0.53,not counted
+2003,44,La Guajira,275.52,2,0.32,not counted
+2003,47,Magdalena,484.13,2,0.56,not counted
+2003,50,Meta,12814.39,12,14.84,not counted
+2003,52,Nariño,17627.61,20,20.42,not counted
+2003,54,Norte de Santander,4471.1,13,5.18,not counted
+2003,68,Santander,631.72,12,0.73,not counted
+2003,76,Valle del Cauca,37,2,0.04,not counted
+2003,81,Arauca,538.04,4,0.62,not counted
+2003,86,Putumayo,7559,9,8.76,not counted
+2003,91,Amazonas,625.26,6,0.72,not counted
+2003,94,Guainía,726,5,0.84,not counted
+2003,95,Guaviare,16163,4,18.72,not counted
+2003,97,Vaupés,1156.84,5,1.34,not counted
+2003,99,Vichada,3818,2,4.42,not counted
+2004,05,Antioquia,5165,27,6.43,not counted
+2004,13,Bolívar,3401.09,14,4.23,not counted
+2004,15,Boyacá,359.08,8,0.45,not counted
+2004,17,Caldas,358.08,4,0.45,not counted
+2004,18,Caquetá,6498,16,8.09,not counted
+2004,19,Cauca,1265.31,7,1.57,not counted
+2004,20,Cesar,,0,,not counted
+2004,23,Córdoba,1535,4,1.91,not counted
+2004,25,Cundinamarca,72,3,0.09,not counted
+2004,27,Chocó,323.33,13,0.40,not counted
+2004,44,La Guajira,556,1,0.69,not counted
+2004,47,Magdalena,706,2,0.88,not counted
+2004,50,Meta,18740,11,23.32,not counted
+2004,52,Nariño,14155.2,16,17.62,not counted
+2004,54,Norte de Santander,3056,11,3.80,not counted
+2004,68,Santander,1124.56,17,1.40,not counted
+2004,76,Valle del Cauca,44.97,2,0.06,not counted
+2004,81,Arauca,1552,5,1.93,not counted
+2004,86,Putumayo,4386.44,9,5.46,not counted
+2004,91,Amazonas,783,5,0.97,not counted
+2004,94,Guainía,721.28,5,0.90,not counted
+2004,95,Guaviare,9770,4,12.16,not counted
+2004,97,Vaupés,1083.69,4,1.35,not counted
+2004,99,Vichada,4692,2,5.84,not counted
+2005,05,Antioquia,6414,24,7.48,not counted
+2005,13,Bolívar,3670,14,4.28,not counted
+2005,15,Boyacá,342,6,0.40,not counted
+2005,17,Caldas,189.46,4,0.22,not counted
+2005,18,Caquetá,4988,16,5.82,not counted
+2005,19,Cauca,2705,12,3.15,not counted
+2005,20,Cesar,,0,,not counted
+2005,23,Córdoba,3136,4,3.66,not counted
+2005,25,Cundinamarca,56,1,0.07,not counted
+2005,27,Chocó,1024.89,14,1.20,not counted
+2005,44,La Guajira,329,2,0.38,not counted
+2005,47,Magdalena,213,1,0.25,not counted
+2005,50,Meta,17305,11,20.18,not counted
+2005,52,Nariño,13875,23,16.18,not counted
+2005,54,Norte de Santander,844,7,0.98,not counted
+2005,68,Santander,981,13,1.14,not counted
+2005,76,Valle del Cauca,28,2,0.03,not counted
+2005,81,Arauca,1883,5,2.20,not counted
+2005,86,Putumayo,8963,10,10.45,not counted
+2005,91,Amazonas,897,5,1.05,not counted
+2005,94,Guainía,752,5,0.88,not counted
+2005,95,Guaviare,8658,4,10.10,not counted
+2005,97,Vaupés,671,5,0.78,not counted
+2005,99,Vichada,7826,2,9.13,not counted
+2006,05,Antioquia,6156,28,7.91,not counted
+2006,13,Bolívar,2382,13,3.06,not counted
+2006,15,Boyacá,441,9,0.57,not counted
+2006,17,Caldas,461,4,0.59,not counted
+2006,18,Caquetá,4967,16,6.38,not counted
+2006,19,Cauca,2105,15,2.70,not counted
+2006,20,Cesar,,0,,not counted
+2006,23,Córdoba,1216,4,1.56,not counted
+2006,25,Cundinamarca,120,4,0.15,not counted
+2006,27,Chocó,816,9,1.05,not counted
+2006,44,La Guajira,166,1,0.21,not counted
+2006,47,Magdalena,271,2,0.35,not counted
+2006,50,Meta,11063,11,14.21,not counted
+2006,52,Nariño,15607,21,20.04,not counted
+2006,54,Norte de Santander,488,10,0.63,not counted
+2006,68,Santander,866,14,1.11,not counted
+2006,76,Valle del Cauca,281,3,0.36,not counted
+2006,81,Arauca,1306,5,1.68,not counted
+2006,86,Putumayo,12253,10,15.74,not counted
+2006,91,Amazonas,692,5,0.89,not counted
+2006,94,Guainía,753,5,0.97,not counted
+2006,95,Guaviare,9477,4,12.17,not counted
+2006,97,Vaupés,460,4,0.59,not counted
+2006,99,Vichada,5523,2,7.09,not counted
+2007,05,Antioquia,9926,26,10.04,not counted
+2007,13,Bolívar,5632,14,5.69,not counted
+2007,15,Boyacá,79,3,0.08,not counted
+2007,17,Caldas,56,3,0.06,not counted
+2007,18,Caquetá,6318,16,6.39,not counted
+2007,19,Cauca,4168,12,4.21,not counted
+2007,20,Cesar,,0,,not counted
+2007,23,Córdoba,1858,3,1.88,not counted
+2007,25,Cundinamarca,131,4,0.13,not counted
+2007,27,Chocó,1080,13,1.09,not counted
+2007,44,La Guajira,87,1,0.09,not counted
+2007,47,Magdalena,278,2,0.28,not counted
+2007,50,Meta,10386,11,10.50,not counted
+2007,52,Nariño,20259,23,20.48,not counted
+2007,54,Norte de Santander,1946,10,1.97,not counted
+2007,68,Santander,1325,15,1.34,not counted
+2007,76,Valle del Cauca,453,3,0.46,not counted
+2007,81,Arauca,2116,5,2.14,not counted
+2007,86,Putumayo,14813,9,14.98,not counted
+2007,91,Amazonas,541,5,0.55,not counted
+2007,94,Guainía,623,5,0.63,not counted
+2007,95,Guaviare,9299,4,9.40,not counted
+2007,97,Vaupés,307,5,0.31,not counted
+2007,99,Vichada,7218,3,7.30,not counted
+2008,05,Antioquia,6096,32,7.53,not counted
+2008,13,Bolívar,5847,13,7.22,not counted
+2008,15,Boyacá,197,4,0.24,not counted
+2008,17,Caldas,187,3,0.23,not counted
+2008,18,Caquetá,4303,16,5.32,not counted
+2008,19,Cauca,5422,15,6.70,not counted
+2008,20,Cesar,5,1,0.01,not counted
+2008,23,Córdoba,1710,4,2.11,not counted
+2008,25,Cundinamarca,12,1,0.01,not counted
+2008,27,Chocó,2794,14,3.45,not counted
+2008,44,La Guajira,160,1,0.20,not counted
+2008,47,Magdalena,391,2,0.48,not counted
+2008,50,Meta,5525,10,6.82,not counted
+2008,52,Nariño,19612,24,24.23,not counted
+2008,54,Norte de Santander,2886,12,3.57,not counted
+2008,68,Santander,1791,12,2.21,not counted
+2008,76,Valle del Cauca,2089,6,2.58,not counted
+2008,81,Arauca,447,5,0.55,not counted
+2008,86,Putumayo,9658,10,11.93,not counted
+2008,91,Amazonas,836,5,1.03,not counted
+2008,94,Guainía,625,5,0.77,not counted
+2008,95,Guaviare,6629,4,8.19,not counted
+2008,97,Vaupés,557,5,0.69,not counted
+2008,99,Vichada,3174,2,3.92,not counted
+2009,05,Antioquia,4553,33,6.69,not counted
+2009,13,Bolívar,4777,14,7.02,not counted
+2009,15,Boyacá,183,6,0.27,not counted
+2009,17,Caldas,167,3,0.25,not counted
+2009,18,Caquetá,3759,16,5.53,not counted
+2009,19,Cauca,6144,16,9.03,not counted
+2009,20,Cesar,,0,,not counted
+2009,23,Córdoba,2781,4,4.09,not counted
+2009,25,Cundinamarca,,0,,not counted
+2009,27,Chocó,1666,14,2.45,not counted
+2009,44,La Guajira,163,1,0.24,not counted
+2009,47,Magdalena,152,4,0.22,not counted
+2009,50,Meta,4295,10,6.31,not counted
+2009,52,Nariño,16427,24,24.15,not counted
+2009,54,Norte de Santander,2713,13,3.99,not counted
+2009,68,Santander,953,16,1.40,not counted
+2009,76,Valle del Cauca,929,3,1.37,not counted
+2009,81,Arauca,417,5,0.61,not counted
+2009,86,Putumayo,5317,10,7.82,not counted
+2009,91,Amazonas,278,7,0.41,not counted
+2009,94,Guainía,538,5,0.79,not counted
+2009,95,Guaviare,8324,4,12.24,not counted
+2009,97,Vaupés,351,6,0.52,not counted
+2009,99,Vichada,3140,3,4.62,not counted
+2010,05,Antioquia,5350,29,8.66,counted
+2010,13,Bolívar,3324,14,5.38,counted
+2010,15,Boyacá,105,3,0.17,counted
+2010,17,Caldas,45,3,0.07,counted
+2010,18,Caquetá,2578,16,4.17,counted
+2010,19,Cauca,5908,14,9.56,counted
+2010,20,Cesar,,0,,counted
+2010,23,Córdoba,3889,4,6.29,counted
+2010,25,Cundinamarca,32,2,0.05,counted
+2010,27,Chocó,3158,19,5.11,counted
+2010,44,La Guajira,134,2,0.22,counted
+2010,47,Magdalena,121,3,0.20,counted
+2010,50,Meta,3008,10,4.87,counted
+2010,52,Nariño,15951,23,25.81,counted
+2010,54,Norte de Santander,1889,11,3.06,counted
+2010,68,Santander,673,12,1.09,counted
+2010,76,Valle del Cauca,665,3,1.08,counted
+2010,81,Arauca,247,5,0.40,counted
+2010,86,Putumayo,4785,10,7.74,counted
+2010,91,Amazonas,338,7,0.55,counted
+2010,94,Guainía,446,5,0.72,counted
+2010,95,Guaviare,5701,4,9.22,counted
+2010,97,Vaupés,721,6,1.17,counted
+2010,99,Vichada,2743,2,4.44,counted
+2011,05,Antioquia,3105,30,4.87,counted
+2011,13,Bolívar,2207,14,3.46,counted
+2011,15,Boyacá,94,4,0.15,counted
+2011,17,Caldas,46,3,0.07,counted
+2011,18,Caquetá,3327,16,5.22,counted
+2011,19,Cauca,6066,11,9.51,counted
+2011,20,Cesar,,0,,counted
+2011,23,Córdoba,1088,4,1.71,counted
+2011,25,Cundinamarca,18,2,0.03,counted
+2011,27,Chocó,2511,21,3.94,counted
+2011,44,La Guajira,16,1,0.03,counted
+2011,47,Magdalena,46,3,0.07,counted
+2011,50,Meta,3039,10,4.77,counted
+2011,52,Nariño,17231,21,27.02,counted
+2011,54,Norte de Santander,3490,16,5.47,counted
+2011,68,Santander,595,12,0.93,counted
+2011,76,Valle del Cauca,981,4,1.54,counted
+2011,81,Arauca,133,5,0.21,counted
+2011,86,Putumayo,9952,9,15.61,counted
+2011,91,Amazonas,122,4,0.19,counted
+2011,94,Guainía,318,4,0.50,counted
+2011,95,Guaviare,6839,4,10.73,counted
+2011,97,Vaupés,277,5,0.43,counted
+2011,99,Vichada,2264,2,3.55,counted
+2012,05,Antioquia,2725,32,5.70,counted
+2012,13,Bolívar,1968,12,4.12,counted
+2012,15,Boyacá,10,2,0.02,counted
+2012,17,Caldas,16,2,0.03,counted
+2012,18,Caquetá,3694,16,7.73,counted
+2012,19,Cauca,4327,12,9.05,counted
+2012,20,Cesar,12,3,0.03,counted
+2012,23,Córdoba,1046,4,2.19,counted
+2012,25,Cundinamarca,,0,,counted
+2012,27,Chocó,3429,25,7.18,counted
+2012,44,La Guajira,10,1,0.02,counted
+2012,47,Magdalena,37,3,0.08,counted
+2012,50,Meta,2699,10,5.65,counted
+2012,52,Nariño,10733,22,22.46,counted
+2012,54,Norte de Santander,4515,16,9.45,counted
+2012,68,Santander,110,12,0.23,counted
+2012,76,Valle del Cauca,482,3,1.01,counted
+2012,81,Arauca,82,4,0.17,counted
+2012,86,Putumayo,6148,10,12.87,counted
+2012,91,Amazonas,98,5,0.21,counted
+2012,94,Guainía,301,6,0.63,counted
+2012,95,Guaviare,3850,4,8.06,counted
+2012,97,Vaupés,254,6,0.53,counted
+2012,99,Vichada,1242,2,2.60,counted
+2013,05,Antioquia,991,28,2.06,counted
+2013,13,Bolívar,925,12,1.92,counted
+2013,15,Boyacá,17,3,0.04,counted
+2013,17,Caldas,8,1,0.02,counted
+2013,18,Caquetá,4322,16,8.97,counted
+2013,19,Cauca,3326,13,6.90,counted
+2013,20,Cesar,13,3,0.03,counted
+2013,23,Córdoba,439,5,0.91,counted
+2013,25,Cundinamarca,,0,,counted
+2013,27,Chocó,1661,22,3.45,counted
+2013,44,La Guajira,6,1,0.01,counted
+2013,47,Magdalena,37,3,0.08,counted
+2013,50,Meta,2898,10,6.01,counted
+2013,52,Nariño,13177,23,27.34,counted
+2013,54,Norte de Santander,6345,15,13.17,counted
+2013,68,Santander,77,10,0.16,counted
+2013,76,Valle del Cauca,398,4,0.83,counted
+2013,81,Arauca,69,5,0.14,counted
+2013,86,Putumayo,7667,10,15.91,counted
+2013,91,Amazonas,110,4,0.23,counted
+2013,94,Guainía,81,5,0.17,counted
+2013,95,Guaviare,4725,4,9.81,counted
+2013,97,Vaupés,184,4,0.38,counted
+2013,99,Vichada,713,2,1.48,counted
+2014,05,Antioquia,2293,27,3.32,counted
+2014,13,Bolívar,1565,13,2.26,counted
+2014,15,Boyacá,14,5,0.02,counted
+2014,17,Caldas,,0,,counted
+2014,18,Caquetá,6542,15,9.46,counted
+2014,19,Cauca,6389,15,9.24,counted
+2014,20,Cesar,10,3,0.01,counted
+2014,23,Córdoba,560,5,0.81,counted
+2014,25,Cundinamarca,,0,,counted
+2014,27,Chocó,1741,20,2.52,counted
+2014,44,La Guajira,,0,,counted
+2014,47,Magdalena,9,2,0.01,counted
+2014,50,Meta,5042,11,7.29,counted
+2014,52,Nariño,17285,26,25.00,counted
+2014,54,Norte de Santander,6944,16,10.04,counted
+2014,68,Santander,25,9,0.04,counted
+2014,76,Valle del Cauca,561,4,0.81,counted
+2014,81,Arauca,26,5,0.04,counted
+2014,86,Putumayo,13609,10,19.69,counted
+2014,91,Amazonas,173,3,0.25,counted
+2014,94,Guainía,66,6,0.10,counted
+2014,95,Guaviare,5658,4,8.18,counted
+2014,97,Vaupés,109,3,0.16,counted
+2014,99,Vichada,511,2,0.74,counted
+2015,05,Antioquia,2402.57,25,2.50,counted
+2015,13,Bolívar,1043.02,12,1.09,counted
+2015,15,Boyacá,7.71,2,0.01,counted
+2015,17,Caldas,,0,,counted
+2015,18,Caquetá,7712.47,16,8.03,counted
+2015,19,Cauca,8660.1,19,9.01,counted
+2015,20,Cesar,33.27,3,0.03,counted
+2015,23,Córdoba,1363,5,1.42,counted
+2015,25,Cundinamarca,,0,,counted
+2015,27,Chocó,1488.8,19,1.55,counted
+2015,44,La Guajira,,0,,counted
+2015,47,Magdalena,6.81,2,0.01,counted
+2015,50,Meta,5002.02,9,5.21,counted
+2015,52,Nariño,29755.49,26,30.97,counted
+2015,54,Norte de Santander,11527.11,15,12.00,counted
+2015,68,Santander,20.66,7,0.02,counted
+2015,76,Valle del Cauca,689.98,5,0.72,counted
+2015,81,Arauca,17.13,4,0.02,counted
+2015,86,Putumayo,20067.63,10,20.89,counted
+2015,91,Amazonas,111.17,3,0.12,counted
+2015,94,Guainía,36.73,3,0.04,counted
+2015,95,Guaviare,5423.12,4,5.64,counted
+2015,97,Vaupés,32.64,2,0.03,counted
+2015,99,Vichada,683.14,1,0.71,counted
+2016,05,Antioquia,8855.28,25,6.06,counted
+2016,13,Bolívar,4094.28,12,2.80,counted
+2016,15,Boyacá,14.99,1,0.01,counted
+2016,17,Caldas,,0,,counted
+2016,18,Caquetá,9343.11,15,6.39,counted
+2016,19,Cauca,12595.44,19,8.62,counted
+2016,20,Cesar,26.4,3,0.02,counted
+2016,23,Córdoba,2668.29,5,1.83,counted
+2016,25,Cundinamarca,,0,,counted
+2016,27,Chocó,1802.84,18,1.23,counted
+2016,44,La Guajira,,0,,counted
+2016,47,Magdalena,34.93,1,0.02,counted
+2016,50,Meta,5463.87,9,3.74,counted
+2016,52,Nariño,42627.38,26,29.17,counted
+2016,54,Norte de Santander,24830.61,15,16.99,counted
+2016,68,Santander,37.24,5,0.03,counted
+2016,76,Valle del Cauca,751.93,5,0.51,counted
+2016,81,Arauca,8.91,2,0.01,counted
+2016,86,Putumayo,25162.41,10,17.22,counted
+2016,91,Amazonas,166.77,3,0.11,counted
+2016,94,Guainía,21.61,3,0.01,counted
+2016,95,Guaviare,6837.99,4,4.68,counted
+2016,97,Vaupés,96.66,1,0.07,counted
+2016,99,Vichada,699.19,1,0.48,counted
+2017,05,Antioquia,13680.83,25,7.98,counted
+2017,13,Bolívar,6179.01,13,3.60,counted
+2017,15,Boyacá,21.99,1,0.01,counted
+2017,17,Caldas,,0,,counted
+2017,18,Caquetá,11793.25,16,6.88,counted
+2017,19,Cauca,15960.31,16,9.31,counted
+2017,20,Cesar,24.35,4,0.01,counted
+2017,23,Córdoba,4780.44,5,2.79,counted
+2017,25,Cundinamarca,,0,,counted
+2017,27,Chocó,2610.59,19,1.52,counted
+2017,44,La Guajira,1.69,1,0.00,counted
+2017,47,Magdalena,7.88,1,0.00,counted
+2017,50,Meta,5577.21,9,3.25,counted
+2017,52,Nariño,45734.62,27,26.67,counted
+2017,54,Norte de Santander,28244.27,15,16.47,counted
+2017,68,Santander,29.99,6,0.02,counted
+2017,76,Valle del Cauca,1261.31,6,0.74,counted
+2017,81,Arauca,121.22,2,0.07,counted
+2017,86,Putumayo,29588.97,9,17.25,counted
+2017,91,Amazonas,165.62,3,0.10,counted
+2017,94,Guainía,30.54,2,0.02,counted
+2017,95,Guaviare,4922.67,4,2.87,counted
+2017,97,Vaupés,105.46,1,0.06,counted
+2017,99,Vichada,652.72,1,0.38,counted
+2018,05,Antioquia,13403.09,27,7.93,counted
+2018,13,Bolívar,8613.68,13,5.10,counted
+2018,15,Boyacá,16.48,2,0.01,counted
+2018,17,Caldas,,0,,counted
+2018,18,Caquetá,11761.72,16,6.96,counted
+2018,19,Cauca,17117.07,19,10.13,counted
+2018,20,Cesar,31.1,3,0.02,counted
+2018,23,Córdoba,4636.41,5,2.74,counted
+2018,25,Cundinamarca,,0,,counted
+2018,27,Chocó,2155.13,17,1.28,counted
+2018,44,La Guajira,1.61,1,0.00,counted
+2018,47,Magdalena,12.45,1,0.01,counted
+2018,50,Meta,2944.59,9,1.74,counted
+2018,52,Nariño,41903.31,27,24.79,counted
+2018,54,Norte de Santander,33597.87,15,19.88,counted
+2018,68,Santander,20.58,6,0.01,counted
+2018,76,Valle del Cauca,1270.56,6,0.75,counted
+2018,81,Arauca,7.44,1,0.00,counted
+2018,86,Putumayo,26407.56,9,15.62,counted
+2018,91,Amazonas,121.65,3,0.07,counted
+2018,94,Guainía,41.22,1,0.02,counted
+2018,95,Guaviare,4339.96,4,2.57,counted
+2018,97,Vaupés,64.74,1,0.04,counted
+2018,99,Vichada,549.97,1,0.33,counted
+2019,05,Antioquia,9481.93,26,6.14,counted
+2019,13,Bolívar,7965.09,13,5.16,counted
+2019,15,Boyacá,4.24,1,0.00,counted
+2019,17,Caldas,,0,,counted
+2019,18,Caquetá,4511.46,16,2.92,counted
+2019,19,Cauca,17355.83,20,11.24,counted
+2019,20,Cesar,38.16,3,0.02,counted
+2019,23,Córdoba,2881.86,5,1.87,counted
+2019,25,Cundinamarca,,0,,counted
+2019,27,Chocó,1248.09,16,0.81,counted
+2019,44,La Guajira,,0,,counted
+2019,47,Magdalena,6.88,1,0.00,counted
+2019,50,Meta,1465.57,7,0.95,counted
+2019,52,Nariño,36964.26,27,23.93,counted
+2019,54,Norte de Santander,41710.97,15,27.00,counted
+2019,68,Santander,2.39,2,0.00,counted
+2019,76,Valle del Cauca,2329,5,1.51,counted
+2019,81,Arauca,,0,,counted
+2019,86,Putumayo,24972.91,9,16.17,counted
+2019,91,Amazonas,124.64,3,0.08,counted
+2019,94,Guainía,22.27,1,0.01,counted
+2019,95,Guaviare,3118.85,4,2.02,counted
+2019,97,Vaupés,25.95,1,0.02,counted
+2019,99,Vichada,245.3,1,0.16,counted
+2020,05,Antioquia,12090.19,25,8.47,counted
+2020,13,Bolívar,9373.25,13,6.56,counted
+2020,15,Boyacá,6.35,1,0.00,counted
+2020,17,Caldas,,0,,counted
+2020,18,Caquetá,2054.94,14,1.44,counted
+2020,19,Cauca,16543.83,20,11.59,counted
+2020,20,Cesar,32.22,3,0.02,counted
+2020,23,Córdoba,3748.82,5,2.63,counted
+2020,25,Cundinamarca,,0,,counted
+2020,27,Chocó,1467.64,17,1.03,counted
+2020,44,La Guajira,,0,,counted
+2020,47,Magdalena,2.07,1,0.00,counted
+2020,50,Meta,1234.86,7,0.86,counted
+2020,52,Nariño,30751.38,27,21.54,counted
+2020,54,Norte de Santander,40083.7,15,28.07,counted
+2020,68,Santander,3.12,2,0.00,counted
+2020,76,Valle del Cauca,1937.86,5,1.36,counted
+2020,81,Arauca,,0,,counted
+2020,86,Putumayo,19986.18,9,14.00,counted
+2020,91,Amazonas,61.45,1,0.04,counted
+2020,94,Guainía,19.15,1,0.01,counted
+2020,95,Guaviare,3226.65,4,2.26,counted
+2020,97,Vaupés,39.33,1,0.03,counted
+2020,99,Vichada,120.98,1,0.08,counted
+2021,05,Antioquia,16980.91,28,8.31,counted
+2021,13,Bolívar,11514.38,13,5.64,counted
+2021,15,Boyacá,17.95,1,0.01,counted
+2021,17,Caldas,,0,,counted
+2021,18,Caquetá,3668.6,15,1.80,counted
+2021,19,Cauca,25099.09,24,12.29,counted
+2021,20,Cesar,10.61,2,0.01,counted
+2021,23,Córdoba,5480.42,5,2.68,counted
+2021,25,Cundinamarca,,0,,counted
+2021,27,Chocó,5060.58,19,2.48,counted
+2021,44,La Guajira,,0,,counted
+2021,47,Magdalena,2.49,1,0.00,counted
+2021,50,Meta,1639.82,6,0.80,counted
+2021,52,Nariño,56515.94,27,27.67,counted
+2021,54,Norte de Santander,42565.15,15,20.84,counted
+2021,68,Santander,10.12,3,0.00,counted
+2021,76,Valle del Cauca,2589.64,5,1.27,counted
+2021,81,Arauca,,0,,counted
+2021,86,Putumayo,28205.21,9,13.81,counted
+2021,91,Amazonas,72.76,1,0.04,counted
+2021,94,Guainía,48.69,1,0.02,counted
+2021,95,Guaviare,4435.22,4,2.17,counted
+2021,97,Vaupés,28.81,1,0.01,counted
+2021,99,Vichada,310.83,1,0.15,counted
+2022,05,Antioquia,16167.98,29,7.03,counted
+2022,13,Bolívar,10368.03,15,4.51,counted
+2022,15,Boyacá,47.29,1,0.02,counted
+2022,17,Caldas,,0,,counted
+2022,18,Caquetá,5613.97,15,2.44,counted
+2022,19,Cauca,26222.72,26,11.40,counted
+2022,20,Cesar,7.68,1,0.00,counted
+2022,23,Córdoba,6363.79,5,2.77,counted
+2022,25,Cundinamarca,,0,,counted
+2022,27,Chocó,5554.8,20,2.41,counted
+2022,44,La Guajira,,0,,counted
+2022,47,Magdalena,3,1,0.00,counted
+2022,50,Meta,1833.62,6,0.80,counted
+2022,52,Nariño,59746.49,27,25.97,counted
+2022,54,Norte de Santander,42034.83,14,18.27,counted
+2022,68,Santander,15.3,3,0.01,counted
+2022,76,Valle del Cauca,2638.92,5,1.15,counted
+2022,81,Arauca,,0,,counted
+2022,86,Putumayo,48034.43,9,20.88,counted
+2022,91,Amazonas,103.39,1,0.04,counted
+2022,94,Guainía,36.92,1,0.02,counted
+2022,95,Guaviare,4934.71,4,2.15,counted
+2022,97,Vaupés,17.05,1,0.01,counted
+2022,99,Vichada,282.7,1,0.12,counted
+2023,05,Antioquia,18785.11,30,7.44,counted
+2023,13,Bolívar,10770.43,15,4.26,counted
+2023,15,Boyacá,53.7,1,0.02,counted
+2023,17,Caldas,,0,,counted
+2023,18,Caquetá,6590,15,2.61,counted
+2023,19,Cauca,31843.71,22,12.61,counted
+2023,20,Cesar,,0,,counted
+2023,23,Córdoba,7425.57,5,2.94,counted
+2023,25,Cundinamarca,,0,,counted
+2023,27,Chocó,6882.17,20,2.72,counted
+2023,44,La Guajira,,0,,counted
+2023,47,Magdalena,2.2,1,0.00,counted
+2023,50,Meta,2194.28,6,0.87,counted
+2023,52,Nariño,64989.81,27,25.73,counted
+2023,54,Norte de Santander,43866.71,14,17.37,counted
+2023,68,Santander,28.2,3,0.01,counted
+2023,76,Valle del Cauca,3361.81,5,1.33,counted
+2023,81,Arauca,,0,,counted
+2023,86,Putumayo,50342.69,9,19.93,counted
+2023,91,Amazonas,65.97,1,0.03,counted
+2023,94,Guainía,41.69,1,0.02,counted
+2023,95,Guaviare,4970.35,4,1.97,counted
+2023,97,Vaupés,14.04,1,0.01,counted
+2023,99,Vichada,343.3,1,0.14,counted
+2024,05,Antioquia,17162.88,30,6.57,counted
+2024,13,Bolívar,10439.7,15,3.99,counted
+2024,15,Boyacá,87.19,1,0.03,counted
+2024,17,Caldas,,0,,counted
+2024,18,Caquetá,4717.01,14,1.80,counted
+2024,19,Cauca,36876.5,23,14.11,counted
+2024,20,Cesar,,0,,counted
+2024,23,Córdoba,6585.25,5,2.52,counted
+2024,25,Cundinamarca,,0,,counted
+2024,27,Chocó,6535.2,18,2.50,counted
+2024,44,La Guajira,,0,,counted
+2024,47,Magdalena,3.31,1,0.00,counted
+2024,50,Meta,2117.4,6,0.81,counted
+2024,52,Nariño,74547.82,27,28.52,counted
+2024,54,Norte de Santander,48739,14,18.65,counted
+2024,68,Santander,73.49,4,0.03,counted
+2024,76,Valle del Cauca,3651.63,5,1.40,counted
+2024,81,Arauca,,0,,counted
+2024,86,Putumayo,44473.32,9,17.01,counted
+2024,91,Amazonas,66.41,1,0.03,counted
+2024,94,Guainía,27.82,1,0.01,counted
+2024,95,Guaviare,5021.05,4,1.92,counted
+2024,97,Vaupés,8.66,1,0.00,counted
+2024,99,Vichada,252.53,1,0.10,counted

@@ -1,0 +1,624 @@
+{
+  "name": "colombia-coca-cultivation",
+  "title": "Coca Growing in Colombia by Municipality and Department",
+  "description": "Colombia had 261,000 hectares planted with coca at the end of 2024, more than five times the 48,000 of 2013 and the most since national surveys began in 2001. Hectares of coca in every growing municipality and department, and the national total, for each year.",
+  "keywords": [
+    "coca cultivation Colombia",
+    "Colombia coca hectares by year",
+    "coca by municipality Colombia",
+    "coca by department Colombia",
+    "cultivos de coca en Colombia",
+    "hectáreas de coca por municipio",
+    "Nariño coca",
+    "Catatumbo coca",
+    "UNODC SIMCI coca data"
+  ],
+  "licenses": [
+    {
+      "name": "CC-BY-SA-4.0",
+      "title": "Creative Commons Attribution-ShareAlike 4.0",
+      "path": "https://creativecommons.org/licenses/by-sa/4.0/"
+    }
+  ],
+  "sources": [
+    {
+      "title": "Portal de Datos Abiertos www.datos.gov.co: Colombian Ministry of Justice, Detección de Cultivos de Coca (hectáreas), from UNODC SIMCI monitoring, last updated 2026-07-08",
+      "path": "https://www.datos.gov.co/d/acs4-3wgp"
+    },
+    {
+      "title": "UNODC, Monitoreo de territorios con presencia de cultivos de coca 2024 (June 2026), used to check the totals",
+      "path": "https://www.unodc.org/rocol/uploads/documents/2026/InformeCC2024/Monitoreo_de_Cultivos_de_Coca_2024.pdf"
+    }
+  ],
+  "upkeep": {
+    "mode": "living",
+    "refresh": "annual",
+    "workflow": ".github/workflows/update.yml",
+    "maxLagDays": 730,
+    "gate": {
+      "resources": {
+        "national": {
+          "key": "year",
+          "dateField": "year",
+          "maxKeyLoss": 0
+        },
+        "departments": {
+          "key": [
+            "year",
+            "department_code"
+          ],
+          "dateField": "year",
+          "maxKeyLoss": 0
+        },
+        "municipalities": {
+          "key": [
+            "year",
+            "municipality_code"
+          ],
+          "dateField": "year",
+          "minRows": 7000
+        }
+      }
+    }
+  },
+  "status": "monitored",
+  "resources": [
+    {
+      "name": "national",
+      "path": "data/national.csv",
+      "title": "Coca planted in Colombia each year since 2001",
+      "mediatype": "text/csv",
+      "encoding": "utf-8",
+      "schema": {
+        "primaryKey": [
+          "year"
+        ],
+        "fields": [
+          {
+            "name": "year",
+            "type": "year",
+            "description": "Survey year. Figures are the area planted at 31 December."
+          },
+          {
+            "name": "coca_hectares",
+            "type": "number",
+            "description": "Hectares planted with coca in the whole country: the sum of the municipality figures. Calculated by DataHub."
+          },
+          {
+            "name": "municipalities_with_coca",
+            "type": "integer",
+            "description": "Number of municipalities and districts with any coca. Counted by DataHub."
+          },
+          {
+            "name": "departments_with_coca",
+            "type": "integer",
+            "description": "Number of departments with any coca. Counted by DataHub."
+          },
+          {
+            "name": "small_fields",
+            "type": "string",
+            "description": "Whether the figures include an allowance for fields under about 0.25 hectares, which satellites miss: not counted up to 2009, counted from 2010.",
+            "constraints": {
+              "enum": [
+                "counted",
+                "not counted"
+              ]
+            }
+          }
+        ]
+      }
+    },
+    {
+      "name": "departments",
+      "path": "data/departments.csv",
+      "title": "Coca planted in each Colombian department each year since 2001",
+      "mediatype": "text/csv",
+      "encoding": "utf-8",
+      "schema": {
+        "primaryKey": [
+          "year",
+          "department_code"
+        ],
+        "fields": [
+          {
+            "name": "year",
+            "type": "year",
+            "description": "Survey year. Figures are the area planted at 31 December."
+          },
+          {
+            "name": "department_code",
+            "type": "string",
+            "description": "Two-digit official department code (DIVIPOLA)."
+          },
+          {
+            "name": "department",
+            "type": "string",
+            "description": "Department name."
+          },
+          {
+            "name": "coca_hectares",
+            "type": "number",
+            "description": "Hectares planted with coca in the department: the sum of its municipality figures. Blank where the source gives none. Calculated by DataHub."
+          },
+          {
+            "name": "municipalities_with_coca",
+            "type": "integer",
+            "description": "Number of municipalities and districts in the department with any coca. Counted by DataHub."
+          },
+          {
+            "name": "share_of_national_percent",
+            "type": "number",
+            "description": "The department's share of all the coca planted in Colombia that year, in percent. Calculated by DataHub."
+          },
+          {
+            "name": "small_fields",
+            "type": "string",
+            "description": "Whether the figures include an allowance for fields under about 0.25 hectares, which satellites miss: not counted up to 2009, counted from 2010.",
+            "constraints": {
+              "enum": [
+                "counted",
+                "not counted"
+              ]
+            }
+          }
+        ]
+      }
+    },
+    {
+      "name": "municipalities",
+      "path": "data/municipalities.csv",
+      "title": "Coca planted in each Colombian municipality each year since 2001",
+      "mediatype": "text/csv",
+      "encoding": "utf-8",
+      "schema": {
+        "primaryKey": [
+          "year",
+          "municipality_code"
+        ],
+        "fields": [
+          {
+            "name": "year",
+            "type": "year",
+            "description": "Survey year. Figures are the area planted at 31 December."
+          },
+          {
+            "name": "department_code",
+            "type": "string",
+            "description": "Two-digit official department code (DIVIPOLA)."
+          },
+          {
+            "name": "department",
+            "type": "string",
+            "description": "Department name."
+          },
+          {
+            "name": "municipality_code",
+            "type": "string",
+            "description": "Five-digit official municipality code (DIVIPOLA); the first two digits are the department."
+          },
+          {
+            "name": "municipality",
+            "type": "string",
+            "description": "Municipality name as the source gives it, with the main town in brackets where the source adds it."
+          },
+          {
+            "name": "area_type",
+            "type": "string",
+            "description": "municipality, or district for a departmental district (corregimiento departamental), an area outside any municipality.",
+            "constraints": {
+              "enum": [
+                "municipality",
+                "district"
+              ]
+            }
+          },
+          {
+            "name": "coca_hectares",
+            "type": "number",
+            "description": "Hectares planted with coca. Blank where the source gives no figure for that year; it never records a zero."
+          },
+          {
+            "name": "small_fields",
+            "type": "string",
+            "description": "Whether the figures include an allowance for fields under about 0.25 hectares, which satellites miss: not counted up to 2009, counted from 2010.",
+            "constraints": {
+              "enum": [
+                "counted",
+                "not counted"
+              ]
+            }
+          }
+        ]
+      }
+    }
+  ],
+  "views": [
+    {
+      "name": "coca-by-year",
+      "title": "Coca planting in Colombia rose from 48,000 hectares in 2013 to 261,000 in 2024",
+      "description": "Hectares planted with coca at 31 December each year, from the UN's satellite monitoring. The dashed line marks a date, not a cause: planting was already rising in 2014.",
+      "resources": [
+        "national"
+      ],
+      "specType": "vega-lite",
+      "spec": {
+        "width": "container",
+        "height": 340,
+        "transform": [
+          {
+            "calculate": "isDate(datum.year) ? utcyear(datum.year) : toNumber(datum.year)",
+            "as": "yr"
+          },
+          {
+            "calculate": "toNumber(datum.coca_hectares)",
+            "as": "ha"
+          },
+          {
+            "calculate": "toNumber(datum.municipalities_with_coca)",
+            "as": "n"
+          },
+          {
+            "calculate": "datum.small_fields == 'counted' ? 'Small fields counted (from 2010)' : 'Small fields not counted (to 2009)'",
+            "as": "series"
+          }
+        ],
+        "layer": [
+          {
+            "transform": [
+              {
+                "filter": "datum.yr == 2015"
+              }
+            ],
+            "mark": {
+              "type": "rule",
+              "strokeDash": [
+                4,
+                4
+              ],
+              "color": "#8b929d"
+            },
+            "encoding": {
+              "x": {
+                "field": "yr",
+                "type": "quantitative",
+                "axis": {
+                  "title": "Year",
+                  "format": "d",
+                  "tickCount": 8,
+                  "grid": false
+                },
+                "scale": {
+                  "zero": false,
+                  "nice": false,
+                  "domainMin": 2001
+                }
+              }
+            }
+          },
+          {
+            "transform": [
+              {
+                "filter": "datum.yr == 2015"
+              }
+            ],
+            "mark": {
+              "type": "text",
+              "align": "right",
+              "dx": -6,
+              "fontSize": 12,
+              "color": "#4b5563",
+              "text": [
+                "2015: order to suspend",
+                "aerial spraying"
+              ]
+            },
+            "encoding": {
+              "x": {
+                "field": "yr",
+                "type": "quantitative",
+                "axis": {
+                  "title": "Year",
+                  "format": "d",
+                  "tickCount": 8,
+                  "grid": false
+                },
+                "scale": {
+                  "zero": false,
+                  "nice": false,
+                  "domainMin": 2001
+                }
+              },
+              "y": {
+                "datum": 235000,
+                "type": "quantitative"
+              }
+            }
+          },
+          {
+            "mark": {
+              "type": "line",
+              "strokeWidth": 2.4
+            },
+            "encoding": {
+              "x": {
+                "field": "yr",
+                "type": "quantitative",
+                "axis": {
+                  "title": "Year",
+                  "format": "d",
+                  "tickCount": 8,
+                  "grid": false
+                },
+                "scale": {
+                  "zero": false,
+                  "nice": false,
+                  "domainMin": 2001
+                }
+              },
+              "y": {
+                "field": "ha",
+                "type": "quantitative",
+                "axis": {
+                  "title": "Hectares of coca",
+                  "format": ",d"
+                },
+                "scale": {
+                  "domainMin": 0
+                }
+              },
+              "color": {
+                "field": "series",
+                "type": "nominal",
+                "title": null,
+                "scale": {
+                  "domain": [
+                    "Small fields not counted (to 2009)",
+                    "Small fields counted (from 2010)"
+                  ],
+                  "range": [
+                    "#8b929d",
+                    "#111827"
+                  ]
+                },
+                "legend": {
+                  "orient": "top",
+                  "labelLimit": 300
+                }
+              },
+              "tooltip": [
+                {
+                  "field": "yr",
+                  "title": "Year",
+                  "format": "d"
+                },
+                {
+                  "field": "ha",
+                  "title": "Hectares of coca",
+                  "format": ",.0f"
+                },
+                {
+                  "field": "n",
+                  "title": "Municipalities with coca",
+                  "format": "d"
+                }
+              ]
+            }
+          },
+          {
+            "transform": [
+              {
+                "filter": "datum.yr == 2013"
+              }
+            ],
+            "mark": {
+              "type": "text",
+              "dy": 16,
+              "fontSize": 12,
+              "fontWeight": "bold",
+              "color": "#111827",
+              "text": "48,000 in 2013"
+            },
+            "encoding": {
+              "x": {
+                "field": "yr",
+                "type": "quantitative",
+                "axis": {
+                  "title": "Year",
+                  "format": "d",
+                  "tickCount": 8,
+                  "grid": false
+                },
+                "scale": {
+                  "zero": false,
+                  "nice": false,
+                  "domainMin": 2001
+                }
+              },
+              "y": {
+                "field": "ha",
+                "type": "quantitative"
+              }
+            }
+          },
+          {
+            "transform": [
+              {
+                "filter": "datum.yr == 2024"
+              }
+            ],
+            "mark": {
+              "type": "text",
+              "dy": -4,
+              "dx": -12,
+              "align": "right",
+              "fontSize": 12,
+              "fontWeight": "bold",
+              "color": "#111827",
+              "text": "261,000 in 2024"
+            },
+            "encoding": {
+              "x": {
+                "field": "yr",
+                "type": "quantitative",
+                "axis": {
+                  "title": "Year",
+                  "format": "d",
+                  "tickCount": 8,
+                  "grid": false
+                },
+                "scale": {
+                  "zero": false,
+                  "nice": false,
+                  "domainMin": 2001
+                }
+              },
+              "y": {
+                "field": "ha",
+                "type": "quantitative"
+              }
+            }
+          }
+        ]
+      }
+    },
+    {
+      "name": "coca-by-department",
+      "title": "Nariño had 75,000 hectares of coca in 2024, up from 13,000 in 2013",
+      "description": "Hectares planted with coca at the end of 2013 and 2024, in the eight departments with the most in 2024.",
+      "resources": [
+        "departments"
+      ],
+      "specType": "vega-lite",
+      "spec": {
+        "width": "container",
+        "height": 380,
+        "transform": [
+          {
+            "calculate": "isDate(datum.year) ? utcyear(datum.year) : toNumber(datum.year)",
+            "as": "yr"
+          },
+          {
+            "filter": "datum.yr == 2013 || datum.yr == 2024"
+          },
+          {
+            "filter": "indexof([\"Nariño\", \"Norte de Santander\", \"Putumayo\", \"Cauca\", \"Antioquia\", \"Bolívar\", \"Córdoba\", \"Chocó\"], datum.department) >= 0"
+          },
+          {
+            "calculate": "toNumber(datum.coca_hectares)",
+            "as": "ha"
+          },
+          {
+            "calculate": "toString(datum.yr)",
+            "as": "y2"
+          }
+        ],
+        "encoding": {
+          "y": {
+            "field": "department",
+            "type": "nominal",
+            "sort": [
+              "Nariño",
+              "Norte de Santander",
+              "Putumayo",
+              "Cauca",
+              "Antioquia",
+              "Bolívar",
+              "Córdoba",
+              "Chocó"
+            ],
+            "axis": {
+              "title": null,
+              "labelFontSize": 12,
+              "ticks": false,
+              "domain": false,
+              "labelLimit": 200
+            }
+          },
+          "yOffset": {
+            "field": "y2",
+            "type": "nominal",
+            "scale": {
+              "domain": [
+                "2013",
+                "2024"
+              ]
+            }
+          },
+          "x": {
+            "field": "ha",
+            "type": "quantitative",
+            "axis": {
+              "title": "Hectares of coca",
+              "format": ",d",
+              "tickCount": 5
+            },
+            "scale": {
+              "domain": [
+                0,
+                85000
+              ]
+            }
+          }
+        },
+        "layer": [
+          {
+            "mark": {
+              "type": "bar"
+            },
+            "encoding": {
+              "color": {
+                "field": "y2",
+                "type": "nominal",
+                "title": null,
+                "scale": {
+                  "domain": [
+                    "2013",
+                    "2024"
+                  ],
+                  "range": [
+                    "#b6bbc3",
+                    "#111827"
+                  ]
+                },
+                "legend": {
+                  "orient": "top"
+                }
+              },
+              "tooltip": [
+                {
+                  "field": "department",
+                  "title": "Department"
+                },
+                {
+                  "field": "y2",
+                  "title": "Year"
+                },
+                {
+                  "field": "ha",
+                  "title": "Hectares of coca",
+                  "format": ",.0f"
+                }
+              ]
+            }
+          },
+          {
+            "mark": {
+              "type": "text",
+              "align": "left",
+              "dx": 4,
+              "fontSize": 11,
+              "color": "#374151"
+            },
+            "encoding": {
+              "text": {
+                "field": "ha",
+                "type": "quantitative",
+                "format": ",.0f"
+              }
+            }
+          }
+        ]
+      }
+    }
+  ]
+}
