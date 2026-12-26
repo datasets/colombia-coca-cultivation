@@ -417,7 +417,9 @@
               "fontSize": 12,
               "fontWeight": "bold",
               "color": "#111827",
-              "text": "48,000 in 2013"
+              "text": "48,000 in 2013",
+              "align": "right",
+              "dx": 12
             },
             "encoding": {
               "x": {
