@@ -382,7 +382,8 @@
                 },
                 "legend": {
                   "orient": "top",
-                  "labelLimit": 300
+                  "labelLimit": 300,
+                  "columns": 1
                 }
               },
               "tooltip": [
